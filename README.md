@@ -105,32 +105,6 @@ The analysis indicates that higher-strength alloy steels such as **AISI 4140** o
 - Design Optimization
 - Engineering Simulation
 
----
-
-## Project Gallery
-
-> Add screenshots of:
-
-- CAD Model
-- Mesh Generation
-- Total Deformation
-- Von Mises Stress
-- Principal Stress
-- Shear Stress
-- Factor of Safety
-
----
-
-## Future Scope
-
-- Fatigue Analysis
-- Modal Analysis
-- Topology Optimization
-- Nonlinear Structural Analysis
-- Experimental Validation
-
----
-
 ## Author
 
 **Yash Pawar**
